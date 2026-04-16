@@ -33,7 +33,7 @@ youtube-dislike-fix/
 
 1. Clona o descarga este repositorio:
    ```bash
-   git clone https://github.com/tu-usuario/youtube-dislike-fix.git
+   git clone https://github.com/GonzaloGz23/youtube-dislike-fix.git
    ```
 
 2. Abre tu navegador basado en Chromium (Chrome, Brave, Edge, etc.) y navega a:
